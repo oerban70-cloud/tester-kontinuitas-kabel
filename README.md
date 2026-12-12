@@ -5,7 +5,7 @@ saat kabelmu nyambung. Dua probe, satu resistor, dan buzzer — tanpa layar,
 tanpa menebak-nebak, tanpa membongkar isolasi.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/Ai08AW3pyhM
 
 ## Komponen
 

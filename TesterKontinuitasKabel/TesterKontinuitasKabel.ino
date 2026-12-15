@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/Ai08AW3pyhM
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // Tester Kontinuitas Kabel — ESP32 + buzzer + LED
 // ============================================================
 // Cara kerja (prinsip pembagi tegangan):
